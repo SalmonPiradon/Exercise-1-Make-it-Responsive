@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Categories</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+                poppins: ['Poppins', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+</head>
+
+<body class="font-poppins">
+    <main class="p-6 flex flex-col gap-10">
+        <header class="text-center">
+            <p class="text-[40px] font-[700] text-[#183B56]">Browse by</br>Job Categories</p>
+        </header>
+    
+        <section class="flex flex-col items-center gap-10 sm:flex-row sm:justify-center">
+    
+            <article class="w-[333px] h-[268px] border rounded-lg flex flex-col justify-evenly gap-15 p-6">
+                <img src="./image/megaphone.png" alt="megaphone-icon" class="size-[80px]">
+                <div class="space-y-3">
+                    <h2 class="text-[20px] text-[#183B56] font-[600]">Digital Marketing</h2>
+                    <div class="flex items-center justify-between">
+                        <p class="text-[16px] font-[400] text-[#5A7184]">143 Jobs Opened</p>
+                        <img src="./image/arrow.png" alt="arrow-icon" class="size-[32px]">
+                    </div>
+                </div>
+            </article>
+    
+            <article class="w-[333px] h-[268px] border rounded-lg flex flex-col justify-evenly gap-15 p-6">
+                <img src="./image/pen.png" alt="pen-icon" class="size-[80px]">
+                <div class="space-y-3">
+                    <h2 class="text-[20px] text-[#183B56] font-[600]">Art & Design</h2>
+                    <div class="flex items-center justify-between">
+                        <p class="text-[16px] font-[400] text-[#5A7184]">110 Jobs Opened</p>
+                        <img src="./image/arrow.png" alt="arrow-icon" class="size-[32px]">
+                    </div>
+                </div>
+            </article>
+    
+            <article class="w-[333px] h-[268px] border rounded-lg flex flex-col justify-evenly gap-15 p-6 bg-[#B3BAC5]/10">
+                <img src="./image/dollar.png" alt="dollar-icon" class="size-[80px]">
+                <div class="space-y-3">
+                    <h2 class="text-[20px] text-[#183B56] font-[600]">Accounting</h2>
+                    <div class="flex items-center justify-between">
+                        <p class="text-[16px] font-[400] text-[#5A7184]">158 Jobs Opened</p>
+                        <img src="./image/arrow.png" alt="arrow-icon" class="size-[32px]">
+                    </div>
+                </div>
+            </article>
+    
+            <article class="w-[333px] h-[268px] border rounded-lg flex flex-col justify-evenly gap-15 p-6">
+                <img src="./image/camera.png" alt="camera-icon" class="size-[80px]">
+                <div class="space-y-3">
+                    <h2 class="text-[20px] text-[#183B56] font-[600]">Photography</h2>
+                    <div class="flex items-center justify-between">
+                        <p class="text-[16px] font-[400] text-[#5A7184]">95 Jobs Opened</p>
+                        <img src="./image/arrow.png" alt="arrow-icon" class="size-[32px]">
+                    </div>
+                </div>
+            </article>
+    
+        </section>
+        <section class="flex flex-col items-center gap-10 sm:flex-row sm:justify-center">
+    
+            <article class="w-[333px] h-[268px] border rounded-lg flex flex-col justify-evenly gap-15 p-6">
+                <img src="./image/writing.png" alt="writing" class="size-[80px]">
+                <div class="space-y-3">
+                    <h2 class="text-[20px] text-[#183B56] font-[600]">Copy Writing</h2>
+                    <div class="flex items-center justify-between">
+                        <p class="text-[16px] font-[400] text-[#5A7184]">113 Jobs Opened</p>
+                        <img src="./image/arrow.png" alt="arrow-icon" class="size-[32px]">
+                    </div>
+                </div>
+            </article>
+    
+            <article class="w-[333px] h-[268px] border rounded-lg flex flex-col justify-evenly gap-15 p-6">
+                <img src="./image/music.png" alt="music-icon" class="size-[80px]">
+                <div class="space-y-3">
+                    <h2 class="text-[20px] text-[#183B56] font-[600]">Music</h2>
+                    <div class="flex items-center justify-between">
+                        <p class="text-[16px] font-[400] text-[#5A7184]">55 Jobs Opened</p>
+                        <img src="./image/arrow.png" alt="arrow-icon" class="size-[32px]">
+                    </div>
+                </div>
+            </article>
+    
+            <article class="w-[333px] h-[268px] border rounded-lg flex flex-col justify-evenly gap-15 p-6">
+                <img src="./image/human.png" alt="human-icon" class="size-[80px]">
+                <div class="space-y-3">
+                    <h2 class="text-[20px] text-[#183B56] font-[600]">Human Resouces</h2>
+                    <div class="flex items-center justify-between">
+                        <p class="text-[16px] font-[400] text-[#5A7184]">25 Jobs Opened</p>
+                        <img src="./image/arrow.png" alt="arrow-icon" class="size-[32px]">
+                    </div>
+                </div>
+            </article>
+    
+            <article
+                class="w-[333px] h-[268px] border rounded-lg flex flex-col justify-evenly gap-15 p-6 bg-[url('./image/pattern.png')]">
+                <div class="flex items-center justify-around">
+                    <p class="text-white text-[24px] font-[500]">Explore</br>30 More</br>Categories</p>
+                    <img src="./image/white-arrow.png" alt="white-arrow" class="size-[60px]">
+                </div>
+            </article>
+    
+        </section>
+    
+        </div>
+    </main>
+
+</body>
+</html>
